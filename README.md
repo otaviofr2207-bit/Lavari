@@ -1,6 +1,6 @@
 Lavari
 <p align="center">
-  <img src="assets/lavari_logo.png" alt="Lavari" width="120">
+  <img src="lavari_logo.png" alt="Lavari" width="120">
 </p><h3 align="center">Um navegador com identidade própria.</h3><p align="center">
   Um navegador independente inspirado no visual do Safari, desenvolvido para Windows.
 </p><p align="center">
