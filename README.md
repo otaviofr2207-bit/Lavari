@@ -39,11 +39,10 @@ Download e instalação
 Acesse a página oficial de Releases:
 
 Baixar o Lavari pelo GitHub
-1. Baixe o arquivo Lavari_Setup.zip da versão desejada.
-2. Extraia o ZIP.
-3. Execute LavariInstaller.exe.
-4. Autorize a solicitação do Windows, caso apareça.
-5. Aguarde a instalação.
+1. Baixe o arquivo <a href="https://github.com/otaviofr2207-bit/Lavari/releases/tag/v1.5.7">LavariInstaller</a> da ultima verção.
+2. Execute LavariInstaller.exe.
+3. Autorize a solicitação do Windows, caso apareça.
+4. Aguarde a instalação.
 O instalador é autossuficiente: o navegador está incluído no próprio executável. Não é necessário manter uma pasta adicional do Lavari ao lado do instalador.
 
 O instalador configura o Lavari em C:\Program Files\Lavari, cria atalhos na Área de Trabalho e no Menu Iniciar e registra a opção de desinstalação do Windows.
@@ -55,7 +54,8 @@ Dados e privacidade
 Os dados do usuário são armazenados localmente em:
 %APPDATA%\Lavari
 Essa pasta pode conter:
-Arquivo ou pasta	Conteúdo
+Arquivo ou pasta 
+Conteúdo
 lavari.db	Histórico, favoritos, ajustes, grupos de abas, zoom e preferências
 profiles/	Cookies, logins e dados dos perfis
 temp_downloads/	Arquivos temporários abertos pelo botão Abrir
@@ -69,36 +69,11 @@ Requisitos
 Para instalar
 - Windows compatível com o instalador.
 - Permissão para instalar aplicativos em C:\Program Files.
-Para executar pelo código-fonte
-- Python 3.10 ou superior.
-- PySide6 e QtWebEngine.
-Executar pelo código-fonte
-Clone o repositório:
-git clone https://github.com/otaviofr2207-bit/Lavari.git
-cd Lavari
-Instale a dependência principal:
-python -m pip install PySide6
-Execute:
-python app.py
-O projeto também contém suporte alternativo a PyQt6 com PyQt6-WebEngine, conforme as dependências disponíveis no ambiente.
-Compilar o instalador
-No Windows, com Python instalado:
-1. Extraia o código-fonte.
-2. Execute build_exe.bat.
-3. Aguarde a instalação das dependências e a geração dos arquivos.
-Ao concluir, a pasta dist conterá:
+
 Arquivo	Descrição
 LavariInstaller.exe	Instalador autossuficiente
 Lavari_Setup.zip	Pacote ZIP de publicação, contendo somente o instalador
 
-
-Para publicar uma versão, anexe dist\Lavari_Setup.zip a uma Release do GitHub com a versão correspondente.
-Tecnologias
-- Python — lógica e estrutura do aplicativo.
-- PySide6 / Qt — interface gráfica.
-- QtWebEngine — mecanismo de exibição das páginas web.
-- SQLite — armazenamento local de histórico, favoritos, preferências e outros dados.
-- PyInstaller — geração dos executáveis e do instalador.
 Atalhos
 Atalho	Ação
 Ctrl + T	Nova aba
@@ -123,9 +98,7 @@ Copyright © 2026 Otávio. Todos os direitos reservados.
 
 O código original, a identidade visual, a marca e os recursos criados especificamente para o Lavari pertencem ao autor, exceto por componentes de terceiros, que seguem suas próprias licenças.
 
-Modificações para uso pessoal são permitidas. Versões modificadas não podem se apresentar falsamente como o projeto original. A autoria e os avisos de direitos autorais devem ser preservados. A venda ou distribuição comercial de versões modificadas exige autorização prévia do autor.
-
-O Lavari utiliza tecnologias de terceiros, incluindo Python, PySide6 e QtWebEngine, sujeitas às respectivas licenças.
+Modificações para uso pessoal são permitidas. Versões modificadas não podem se apresentar falsamente como o projeto original. A autoria e os avisos de direitos autorais devem ser preservados. A venda ou distribuição comercial de versões modificadas exige autorização do autor.
 
 Consulte [COPYRIGHT.md](COPYRIGHT.md) para os termos completos.
 Autor
