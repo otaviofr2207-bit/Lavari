@@ -4,7 +4,7 @@ Lavari
 </p><h3 align="center">Um navegador com identidade própria.</h3><p align="center">
   Um navegador independente inspirado no visual do Safari, desenvolvido para Windows.
 </p><p align="center">
-  <a href="https://github.com/otaviofr2207-bit/Lavari/releases">Baixar Lavari</a>
+  <a href="https://github.com/otaviofr2207-bit/Lavari/releases/tag/v1.5.7">Baixar Lavari</a>
   ·
   <a href="https://github.com/otaviofr2207-bit/Lavari/releases">Versões</a>
 </p>Sobre o Lavari
